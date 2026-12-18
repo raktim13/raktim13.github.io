@@ -471,7 +471,7 @@ function createFallLeaves() {
         element.innerHTML = `
     <img
         class="fall-leaf-image"
-        src="maple-leaves.png"
+        src="snowflake.png"
         alt=""
         draggable="false"
     >
